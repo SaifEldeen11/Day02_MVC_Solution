@@ -1,0 +1,36 @@
+﻿@{
+    Layout = null; /* no shared layout, full page here */
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/css/bootstrap.css" />
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="text-center mt-5">
+        <nav>
+            <a href="@Url.Action("Index", "Home")" class="btn btn-primary">Home</a>
+            <a href="@Url.Action("Privacy", "Home")" class="btn btn-warning">Privacy</a>
+            <a href="@Url.Action("AboutUs", "Home")" class="btn btn-success">About Us</a>
+            <a href="@Url.Action("ContactUs", "Home")" class="btn btn-info">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- BODY -->
+    <section class="text-center">
+        <div class="mt-2 bg-primary p-5 text-white rounded">
+            <h1>Welcome to Sefo's Academy</h1>
+            <p>Home Page</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center mt-4">
+        <p>Copy Rights</p>
+    </footer>
+</body>
+</html>
